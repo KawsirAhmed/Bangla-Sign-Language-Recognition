@@ -1,0 +1,122 @@
+{
+  "0_shunno": {
+    "id": 0,
+    "key": "0_shunno",
+    "bangla": "০ (শূন্য)",
+    "token": "০",
+    "english": "Zero",
+    "guide": "Thumb + Index tip touch ('O' circle), other 3 fingers up"
+  },
+  "10_valo": {
+    "id": 10,
+    "key": "10_valo",
+    "bangla": "ভালো (Good)",
+    "token": "ভালো",
+    "english": "Good",
+    "guide": "Thumbs Up: only Thumb extended upward, 4 fingers curled"
+  },
+  "11_na": {
+    "id": 11,
+    "key": "11_na",
+    "bangla": "না / বন্ধ (No)",
+    "token": "না",
+    "english": "No / Stop",
+    "guide": "Closed Fist: all fingers curled into palm"
+  },
+  "12_kharap": {
+    "id": 12,
+    "key": "12_kharap",
+    "bangla": "খারাপ (Bad)",
+    "token": "খারাপ",
+    "english": "Bad",
+    "guide": "Thumbs Down: Thumb pointing downward, 4 fingers curled"
+  },
+  "13_olpo": {
+    "id": 13,
+    "key": "13_olpo",
+    "bangla": "অল্প (Little)",
+    "token": "অল্প",
+    "english": "Little",
+    "guide": "Only Pinky finger up, all other fingers & thumb curled"
+  },
+  "14_sahajjo": {
+    "id": 14,
+    "key": "14_sahajjo",
+    "bangla": "সাহায্য (Help)",
+    "token": "সাহায্য",
+    "english": "Help",
+    "guide": "Index + Pinky fingers up, Thumb folded, Middle & Ring curled"
+  },
+  "1_ek": {
+    "id": 1,
+    "key": "1_ek",
+    "bangla": "১ (এক)",
+    "token": "১",
+    "english": "One",
+    "guide": "Only Index finger straight up, others curled"
+  },
+  "2_dui": {
+    "id": 2,
+    "key": "2_dui",
+    "bangla": "২ (দুই)",
+    "token": "২",
+    "english": "Two",
+    "guide": "Index + Middle fingers up ('V' shape)"
+  },
+  "3_tin": {
+    "id": 3,
+    "key": "3_tin",
+    "bangla": "৩ (তিন)",
+    "token": "৩",
+    "english": "Three",
+    "guide": "Index + Middle + Ring fingers up, Thumb & Pinky curled"
+  },
+  "4_char": {
+    "id": 4,
+    "key": "4_char",
+    "bangla": "৪ (চার)",
+    "token": "৪",
+    "english": "Four",
+    "guide": "Four fingers up, Thumb folded across palm"
+  },
+  "5_pach": {
+    "id": 5,
+    "key": "5_pach",
+    "bangla": "৫ (পাঁচ)",
+    "token": "৫",
+    "english": "Five",
+    "guide": "Open palm: all 5 fingers extended & spread"
+  },
+  "6_chhoy": {
+    "id": 6,
+    "key": "6_chhoy",
+    "bangla": "৬ (ছয়)",
+    "token": "৬",
+    "english": "Six",
+    "guide": "Thumb + Pinky extended (Shaka gesture)"
+  },
+  "7_sat": {
+    "id": 7,
+    "key": "7_sat",
+    "bangla": "৭ (সাত)",
+    "token": "৭",
+    "english": "Seven",
+    "guide": "Thumb + Index extended ('L' shape), others curled"
+  },
+  "8_aat": {
+    "id": 8,
+    "key": "8_aat",
+    "bangla": "৮ (আট)",
+    "token": "৮",
+    "english": "Eight",
+    "guide": "Thumb + Index + Middle extended, Ring & Pinky curled"
+  },
+  "9_noy": {
+    "id": 9,
+    "key": "9_noy",
+    "bangla": "৯ (নয়)",
+    "token": "৯",
+    "english": "Nine",
+    "guide": "Thumb + Index + Pinky extended, Middle & Ring curled"
+  }
+}

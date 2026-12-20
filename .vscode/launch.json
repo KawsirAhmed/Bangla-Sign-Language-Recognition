@@ -1,0 +1,52 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Real-Time Bangla Sign Recognition (Webcam)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["--mode", "predict"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Add New Bangla Sign (Teach AI)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["--mode", "add"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Collect Custom Webcam Data",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["--mode", "collect"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train & Benchmark Models (RF / SVM / MLP)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["--mode", "train"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Interactive Launcher (main.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Offline Self-Test",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["--mode", "test"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

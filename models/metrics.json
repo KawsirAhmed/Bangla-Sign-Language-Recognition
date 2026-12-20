@@ -1,0 +1,137 @@
+{
+  "best_model": "RandomForest",
+  "num_samples": 6750,
+  "num_classes": 15,
+  "num_features": 68,
+  "benchmark": [
+    {
+      "model": "RandomForest",
+      "cv_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "model": "SVM_RBF",
+      "cv_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "model": "MLP_NeuralNet",
+      "cv_accuracy": 0.9993,
+      "test_accuracy": 0.9993,
+      "macro_f1": 0.9993
+    },
+    {
+      "model": "KNN_Distance",
+      "cv_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "classification_report": {
+    "0_shunno": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "10_valo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "11_na": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "12_kharap": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "13_olpo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "14_sahajjo": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "1_ek": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "2_dui": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "3_tin": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "4_char": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "5_pach": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "6_chhoy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "7_sat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "8_aat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "9_noy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1350.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1350.0
+    }
+  }
+}
